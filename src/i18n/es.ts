@@ -129,6 +129,20 @@ const d: typeof fr = {
       forWho: ['Validación en línea en los 3 meses siguientes a su llegada', 'Una tasa que pagar', 'Después se renueva como permiso de residencia'],
       docs: ['Su visado VLS-TS', 'Fecha de entrada en Francia', 'Dirección en Francia'],
     },
+    'refere-mesures-utiles': {
+      menu: 'Référé mesures utiles', line: 'La prefectura no responde, sin récépissé', title: 'Référé mesures utiles — procedimiento de urgencia',
+      lead: 'Permiso caducado, solicitud sin respuesta, ningún récépissé: trabajo, alternancia y derechos quedan en suspenso. Redactamos y presentamos la demanda para que el juez ordene a la prefectura actuar.',
+      forWho: ['Solicitud de permiso presentada, o imposible conseguir cita', 'Permiso caducado sin récépissé ni attestation de prolongation d’instruction', 'Empleo perdido o en riesgo, alternancia o prácticas bloqueadas, prestaciones suspendidas', 'Recordatorios a la prefectura sin respuesta'],
+      docs: ['Prueba de la presentación de la solicitud (ANEF o prefectura)', 'Último permiso de residencia o récépissé', 'Recordatorios enviados a la prefectura', 'Pruebas de la urgencia: contrato de trabajo o de alternancia, carta del empleador, suspensión de prestaciones'],
+      note: 'Artículo L. 521-3 del Code de justice administrative: en caso de urgencia, el juez puede ordenar cualquier medida útil, incluso sin decisión previa de la administración.',
+      faq: [
+        { q: '¿Qué es el référé mesures utiles?', a: 'Un procedimiento de urgencia ante el tribunal administrativo. El juez puede ordenar al prefecto que le entregue un récépissé, una attestation de prolongation d’instruction o una cita, en el plazo que él fije.' },
+        { q: '¿En qué situaciones?', a: 'Su permiso ha caducado mientras su solicitud está en trámite, la prefectura no responde y usted pierde su empleo, su contrato de alternancia o sus prestaciones por falta de documento. O no consigue cita para presentar su solicitud.' },
+        { q: 'Soy estudiante en alternancia y me han suspendido el contrato. ¿Qué hago?', a: 'Sin récépissé, el empleador ya no puede dejarle trabajar y el contrato peligra. Es justamente la urgencia que el juez tiene en cuenta. Contáctenos sin esperar.' },
+        { q: '¿Hay que reclamar primero a la prefectura?', a: 'Sí. El juez comprueba que usted ha hecho las gestiones necesarias. Redactamos los recordatorios y, si nada cambia, la demanda.' },
+        { q: '¿Necesito un abogado?', a: 'No. Esta demanda puede presentarse sin abogado ante el tribunal administrativo. La redactamos, reunimos los documentos y le preparamos para la audiencia.' },
+      ],
+    },
     'regroupement-familial': {
       menu: 'Reagrupación familiar', line: 'Traer a su familia', title: 'Reagrupación familiar',
       lead: 'Traer a su familia a Francia, con un expediente que no deje nada al azar.',
@@ -206,6 +220,7 @@ const d: typeof fr = {
       conditions: 'Requisitos', forWho: '¿Es para usted?', dossier: 'Expediente', docs: 'Documentos principales',
       docsNote: 'Lista orientativa: la definitiva depende de su caso.',
       oqtfBanner: '¿Denegación con OQTF?', oqtfGo: 'Actuar a tiempo', stepsTitle: 'Un expediente bien hecho.',
+      rmuBanner: '¿Permiso caducado y sin récépissé?', rmuGo: 'Desbloquear la situación',
       others: 'Otras opciones.', descSuffix: 'Primera cita gratis.',
     },
     home: {
@@ -215,7 +230,7 @@ const d: typeof fr = {
       lead: 'Permisos de residencia, nacionalidad, visados. Y, cuando cada día cuenta, el recurso contra una OQTF.',
       book: 'Pedir cita', alertQ: '¿Ha recibido una OQTF?', alertD: 'El plazo para recurrir empieza a contar el día que la recibe.', alertGo: 'Actuar ya',
       demand: '¿En qué podemos ayudarle?',
-      chips: ['Recurrir una OQTF', 'Permiso de residencia', 'Renovación', 'Nacionalidad', 'Visado', 'Reagrupación familiar', 'DALO', 'DCEM'],
+      chips: ['Recurrir una OQTF', 'Permiso de residencia', 'Renovación', 'Sin récépissé', 'Nacionalidad', 'Visado', 'Reagrupación familiar', 'DALO', 'DCEM'],
       oEyebrow: 'Nuestra prioridad', oH2: 'Recurso contra la OQTF.',
       oP: 'La orden de abandonar Francia se puede recurrir. Redactamos su recurso y lo presentamos antes de que venza el plazo.',
       oBtn: 'Cómo funciona', oCall: 'Urgente',
@@ -267,7 +282,7 @@ const d: typeof fr = {
       formTitle: 'Cada hora cuenta.',
     },
     servicesPage: {
-      title: 'Todos los servicios', desc: 'Recursos contra la OQTF, permiso de residencia, nacionalidad francesa, visados, reagrupación familiar, DALO, DCEM. Gestión administrativa.',
+      title: 'Todos los servicios', desc: 'Recursos contra la OQTF, permiso de residencia, nacionalidad francesa, visados, référé mesures utiles, reagrupación familiar, DALO, DCEM. Gestión administrativa.',
       h1: 'Servicios.', featD: '30 días, 7 días o 24 horas: actúe a tiempo.',
     },
     why: {

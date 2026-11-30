@@ -4,7 +4,7 @@ import Steps from '../components/Steps.astro';
 import Faq from '../components/Faq.astro';
 import FormSection from '../components/FormSection.astro';
 import PhoneBtn from '../components/PhoneBtn.astro';
-import { OQTF_PATH, bySlug, childrenOf } from '../data/services';
+import { OQTF_PATH, RMU_PATH, bySlug, childrenOf } from '../data/services';
 import { getLang, t, lp } from '../i18n';
 interface Props { slug: string }
 const lang = getLang(Astro.url);
@@ -83,6 +83,15 @@ const top = parent ?? s;
     </section>
   )}
 
+  {top.slug === 'titre-de-sejour' && (
+    <section class="wrap rmu-wrap">
+      <a class="rmu reveal" href={lp(lang, RMU_PATH)}>
+        <span class="t">{S.rmuBanner}</span>
+        <span class="go">{S.rmuGo} <span class="arrow">→</span></span>
+      </a>
+    </section>
+  )}
+
   <Steps title={S.stepsTitle} />
 
   {siblings.length > 0 && (
@@ -116,6 +125,11 @@ const top = parent ?? s;
   .oqtf { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; background: var(--night); color: #fff; border-radius: var(--radius); padding: 1.5rem 2rem; }
   .oqtf .t { font-size: 1.25rem; }
   .oqtf .go { margin-left: auto; font-weight: 500; }
+  .rmu-wrap { margin-top: 1rem; }
+  .rmu { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 2rem; color: var(--ink); transition: border-color .2s; }
+  .rmu:hover { border-color: var(--brand); }
+  .rmu .t { font-size: 1.15rem; }
+  .rmu .go { margin-left: auto; font-weight: 500; color: var(--brand); }
   .tag { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; padding: .35rem .7rem; border-radius: 999px; background: var(--urgent); font-weight: 500; }
   @media (max-width: 860px) { .h-in, .cols { grid-template-columns: 1fr; } }
 </style>

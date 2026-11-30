@@ -23,6 +23,7 @@ const NODES: Node[] = [
   { slug: 'visa/long-sejour', group: 'visa', parent: 'visa' },
   { slug: 'visa/renouvellement-visa', group: 'visa', parent: 'visa' },
   { slug: 'visa/vls-ts', group: 'visa', parent: 'visa' },
+  { slug: 'refere-mesures-utiles', group: 'complementaires' },
   { slug: 'regroupement-familial', group: 'complementaires' },
   { slug: 'dalo', group: 'complementaires' },
   { slug: 'dcem', group: 'complementaires' },
@@ -31,6 +32,7 @@ const NODES: Node[] = [
 export const SLUGS = NODES.map((n) => n.slug);
 export const GROUP_IDS = ['naturalisation', 'titre-de-sejour', 'visa', 'complementaires'] as const;
 export const OQTF_PATH = '/services/contestation-oqtf/';
+export const RMU_PATH = '/services/refere-mesures-utiles/';
 
 export type Service = Node & ReturnType<typeof svcText> & { href: string };
 

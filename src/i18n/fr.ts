@@ -138,6 +138,20 @@ const services: Record<string, SvcText> = {
     docs: ['VLS-TS', 'Date d’entrée en France', 'Adresse en France'],
   },
   // ——— Complémentaires
+  'refere-mesures-utiles': {
+    menu: 'Référé mesures utiles', line: 'Préfecture sans réponse, pas de récépissé', title: 'Référé mesures utiles',
+    lead: 'Titre expiré, demande sans réponse, aucun récépissé : travail, alternance et droits sont suspendus. Nous rédigeons et déposons la requête pour que le juge ordonne à la préfecture d’agir.',
+    forWho: ['Demande de titre déposée, ou rendez-vous impossible à obtenir', 'Titre expiré sans récépissé ni attestation de prolongation d’instruction', 'Emploi perdu ou menacé, alternance ou stage bloqué, droits sociaux suspendus', 'Relances à la préfecture restées sans réponse'],
+    docs: ['Preuve du dépôt de la demande (ANEF ou préfecture)', 'Dernier titre de séjour ou récépissé', 'Relances envoyées à la préfecture', 'Preuves de l’urgence : contrat de travail ou d’alternance, courrier de l’employeur, suspension des droits'],
+    note: 'Article L. 521-3 du code de justice administrative : en cas d’urgence, le juge des référés peut ordonner toutes mesures utiles, même en l’absence de décision préalable de l’administration.',
+    faq: [
+      { q: 'Qu’est-ce que le référé mesures utiles ?', a: 'Une procédure d’urgence devant le tribunal administratif. Le juge peut ordonner au préfet de vous délivrer un récépissé, une attestation de prolongation d’instruction ou un rendez-vous, dans un délai qu’il fixe.' },
+      { q: 'Dans quelles situations ?', a: 'Votre titre a expiré alors que votre demande est en cours, la préfecture ne répond pas, et vous perdez votre emploi, votre contrat d’alternance ou vos droits faute de document. Ou vous ne parvenez pas à obtenir de rendez-vous pour déposer votre demande.' },
+      { q: 'Je suis étudiant en alternance, mon contrat est suspendu. Que faire ?', a: 'Sans récépissé, l’employeur ne peut plus vous faire travailler et le contrat est menacé. C’est précisément l’urgence que le juge prend en compte. Contactez-nous sans attendre.' },
+      { q: 'Faut-il d’abord relancer la préfecture ?', a: 'Oui. Le juge vérifie que vous avez fait les démarches utiles. Nous rédigeons les relances, puis la requête si rien ne bouge.' },
+      { q: 'Faut-il un avocat ?', a: 'Non. Cette requête peut être présentée sans avocat devant le tribunal administratif. Nous la rédigeons, réunissons les pièces et vous préparons à l’audience.' },
+    ],
+  },
   'regroupement-familial': {
     menu: 'Regroupement familial', line: 'Faire venir votre famille', title: 'Regroupement familial',
     lead: 'Réunir votre famille en France, sur un dossier sans faille.',
@@ -216,6 +230,7 @@ const ui = {
     conditions: 'Conditions', forWho: 'Pour qui ?', dossier: 'Dossier', docs: 'Pièces principales',
     docsNote: 'Liste indicative. La liste complète dépend de votre situation.',
     oqtfBanner: 'Refus assorti d’une OQTF ?', oqtfGo: 'Agir dans les délais', stepsTitle: 'Un dossier bien préparé.',
+      rmuBanner: 'Titre expiré, pas de récépissé ?', rmuGo: 'Débloquer la situation',
     others: 'Autres démarches.', descSuffix: '1er rendez-vous gratuit.',
   },
   home: {
@@ -225,7 +240,7 @@ const ui = {
     lead: 'Titre de séjour, naturalisation, visa. Et, quand chaque jour compte, la contestation d’une OQTF.',
     book: 'Prendre rendez-vous', alertQ: 'Vous avez reçu une OQTF ?', alertD: 'Le délai de recours court dès la notification.', alertGo: 'Agir maintenant',
     demand: 'Quelle est votre demande ?',
-    chips: ['Contester une OQTF', 'Titre de séjour', 'Renouvellement', 'Naturalisation', 'Visa', 'Regroupement familial', 'DALO', 'DCEM'],
+    chips: ['Contester une OQTF', 'Titre de séjour', 'Renouvellement', 'Pas de récépissé', 'Naturalisation', 'Visa', 'Regroupement familial', 'DALO', 'DCEM'],
     oEyebrow: 'Notre priorité', oH2: 'Contestation d’OQTF.',
     oP: 'Une obligation de quitter le territoire se conteste. Nous rédigeons votre recours et le déposons avant l’expiration du délai.',
     oBtn: 'Comprendre la démarche', oCall: 'Urgence',
@@ -277,7 +292,7 @@ const ui = {
     formTitle: 'Chaque heure compte.',
   },
   servicesPage: {
-    title: 'Tous nos services', desc: 'Contestation d’OQTF, titre de séjour, naturalisation, visa, regroupement familial, DALO, DCEM. Accompagnement administratif.',
+    title: 'Tous nos services', desc: 'Contestation d’OQTF, titre de séjour, naturalisation, visa, référé mesures utiles, regroupement familial, DALO, DCEM. Accompagnement administratif.',
     h1: 'Nos services.', featD: '30 jours, 7 jours ou 24 heures : agir dans les délais.',
   },
   why: {

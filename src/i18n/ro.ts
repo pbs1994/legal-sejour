@@ -129,6 +129,20 @@ const d: typeof fr = {
       forWho: ['Validare online în 3 luni de la sosire', 'O taxă de plătit', 'Apoi se reînnoiește ca permis de ședere'],
       docs: ['Viza VLS-TS', 'Data intrării în Franța', 'Adresa din Franța'],
     },
+    'refere-mesures-utiles': {
+      menu: 'Référé mesures utiles', line: 'Prefectura nu răspunde, fără récépissé', title: 'Référé mesures utiles — procedură de urgență',
+      lead: 'Permis expirat, cerere fără răspuns, niciun récépissé: munca, ucenicia și drepturile sunt blocate. Redactăm și depunem cererea prin care judecătorul obligă prefectura să acționeze.',
+      forWho: ['Cerere de permis depusă sau imposibil de obținut o programare', 'Permis expirat fără récépissé sau attestation de prolongation d’instruction', 'Loc de muncă pierdut sau amenințat, ucenicie ori stagiu blocat, drepturi suspendate', 'Reveniri la prefectură rămase fără răspuns'],
+      docs: ['Dovada depunerii cererii (ANEF sau prefectură)', 'Ultimul permis de ședere sau récépissé', 'Revenirile trimise prefecturii', 'Dovezi ale urgenței: contract de muncă sau de ucenicie, scrisoare de la angajator, suspendarea drepturilor'],
+      note: 'Articolul L. 521-3 din Code de justice administrative: în caz de urgență, judecătorul poate dispune orice măsură utilă, chiar și fără o decizie prealabilă a administrației.',
+      faq: [
+        { q: 'Ce este référé mesures utiles?', a: 'O procedură de urgență la tribunalul administrativ. Judecătorul poate obliga prefectul să vă elibereze un récépissé, o attestation de prolongation d’instruction sau o programare, într-un termen stabilit de el.' },
+        { q: 'În ce situații?', a: 'Permisul a expirat în timp ce cererea e în curs, prefectura nu răspunde, iar dumneavoastră pierdeți locul de muncă, contractul de ucenicie sau drepturile din lipsa unui document. Sau nu reușiți să obțineți o programare pentru depunere.' },
+        { q: 'Sunt student în alternanță și contractul mi-a fost suspendat. Ce fac?', a: 'Fără récépissé, angajatorul nu vă mai poate lăsa să lucrați, iar contractul e în pericol. Este exact urgența de care ține cont judecătorul. Contactați-ne imediat.' },
+        { q: 'Trebuie să revin mai întâi la prefectură?', a: 'Da. Judecătorul verifică dacă ați făcut demersurile necesare. Redactăm revenirile, apoi cererea, dacă nu se mișcă nimic.' },
+        { q: 'Am nevoie de avocat?', a: 'Nu. Această cerere poate fi depusă fără avocat la tribunalul administrativ. O redactăm, adunăm actele și vă pregătim pentru ședință.' },
+      ],
+    },
     'regroupement-familial': {
       menu: 'Reîntregirea familiei', line: 'Să vă aduceți familia', title: 'Reîntregirea familiei',
       lead: 'Să vă aduceți familia în Franța, cu un dosar care nu lasă loc de discuții.',
@@ -206,6 +220,7 @@ const d: typeof fr = {
       conditions: 'Condiții', forWho: 'Pentru cine este', dossier: 'Dosarul', docs: 'Actele principale',
       docsNote: 'Listă orientativă — lista exactă depinde de situația dumneavoastră.',
       oqtfBanner: 'Refuz cu OQTF?', oqtfGo: 'Acționați la timp', stepsTitle: 'Un dosar făcut cum trebuie.',
+      rmuBanner: 'Permis expirat, fără récépissé?', rmuGo: 'Deblocați situația',
       others: 'Alte variante.', descSuffix: 'Prima întâlnire e gratuită.',
     },
     home: {
@@ -215,7 +230,7 @@ const d: typeof fr = {
       lead: 'Permis de ședere, cetățenie, vize. Iar când contează fiecare zi, contestarea unei OQTF.',
       book: 'Programare', alertQ: 'Ați primit o OQTF?', alertD: 'Termenul de contestare curge din ziua în care ați primit-o.', alertGo: 'Acționați acum',
       demand: 'Cu ce vă putem ajuta?',
-      chips: ['Contestarea OQTF', 'Permis de ședere', 'Reînnoire', 'Cetățenie', 'Viză', 'Reîntregirea familiei', 'DALO', 'DCEM'],
+      chips: ['Contestarea OQTF', 'Permis de ședere', 'Reînnoire', 'Fără récépissé', 'Cetățenie', 'Viză', 'Reîntregirea familiei', 'DALO', 'DCEM'],
       oEyebrow: 'Prioritatea noastră', oH2: 'Contestarea OQTF.',
       oP: 'Ordinul de a părăsi Franța se poate contesta. Redactăm contestația și o depunem înainte să expire termenul.',
       oBtn: 'Cum funcționează', oCall: 'Urgent',
@@ -267,7 +282,7 @@ const d: typeof fr = {
       formTitle: 'Fiecare oră contează.',
     },
     servicesPage: {
-      title: 'Toate serviciile', desc: 'Contestarea OQTF, permis de ședere, cetățenie franceză, vize, reîntregirea familiei, DALO, DCEM. Asistență administrativă.',
+      title: 'Toate serviciile', desc: 'Contestarea OQTF, permis de ședere, cetățenie franceză, vize, référé mesures utiles, reîntregirea familiei, DALO, DCEM. Asistență administrativă.',
       h1: 'Servicii.', featD: '30 de zile, 7 zile sau 24 de ore — acționați la timp.',
     },
     why: {

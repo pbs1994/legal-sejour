@@ -129,6 +129,20 @@ const d: typeof fr = {
       forWho: ['Online validation within 3 months of arriving', 'A fee to pay', 'Renewed afterwards as a residence permit'],
       docs: ['Your VLS-TS', 'Date of arrival in France', 'Address in France'],
     },
+    'refere-mesures-utiles': {
+      menu: 'Urgent interim relief (référé)', line: 'No reply from the préfecture, no récépissé', title: 'Référé mesures utiles',
+      lead: 'Permit expired, application unanswered, no récépissé: your job, apprenticeship and benefits are on hold. We draft and file the application asking the judge to order the préfecture to act.',
+      forWho: ['Permit application filed, or no appointment available', 'Permit expired with no récépissé or extension certificate (attestation de prolongation d’instruction)', 'Job lost or at risk, apprenticeship or internship blocked, benefits suspended', 'Follow-ups to the préfecture left unanswered'],
+      docs: ['Proof the application was filed (ANEF or préfecture)', 'Your last residence permit or récépissé', 'Follow-up messages sent to the préfecture', 'Proof of urgency: employment or apprenticeship contract, letter from the employer, benefits suspension'],
+      note: 'Article L. 521-3 of the Code de justice administrative: in an emergency, the judge may order any useful measure, even when the administration has issued no decision.',
+      faq: [
+        { q: 'What is a référé mesures utiles?', a: 'An emergency procedure before the administrative court. The judge can order the préfet to issue you a récépissé, an extension certificate or an appointment, within a deadline the judge sets.' },
+        { q: 'When does it apply?', a: 'Your permit has expired while your application is pending, the préfecture does not reply, and you are losing your job, apprenticeship or benefits for lack of a document. Or you simply cannot get an appointment to file your application.' },
+        { q: 'I’m a student on an apprenticeship and my contract is suspended. What can I do?', a: 'Without a récépissé, your employer can no longer let you work and the contract is at risk. That is exactly the kind of urgency the judge takes into account. Contact us right away.' },
+        { q: 'Do I have to chase the préfecture first?', a: 'Yes. The judge checks that you have taken the necessary steps. We write the follow-ups, then the application if nothing moves.' },
+        { q: 'Do I need a lawyer?', a: 'No. This application can be filed without a lawyer before the administrative court. We draft it, gather the documents and prepare you for the hearing.' },
+      ],
+    },
     'regroupement-familial': {
       menu: 'Family reunification', line: 'Bringing your family over', title: 'Family reunification',
       lead: 'Bring your family to France, with a file that leaves nothing to chance.',
@@ -206,6 +220,7 @@ const d: typeof fr = {
       conditions: 'Requirements', forWho: 'Is this for you?', dossier: 'Your file', docs: 'Key documents',
       docsNote: 'For guidance only — the full list depends on your situation.',
       oqtfBanner: 'Refused, with an OQTF?', oqtfGo: 'Act before the deadline', stepsTitle: 'A file done properly.',
+      rmuBanner: 'Permit expired, no récépissé?', rmuGo: 'Get things moving',
       others: 'Other options.', descSuffix: 'Free first appointment.',
     },
     home: {
@@ -215,7 +230,7 @@ const d: typeof fr = {
       lead: 'Residence permits, citizenship, visas — and, when every day counts, appealing an OQTF.',
       book: 'Book an appointment', alertQ: 'Received an OQTF?', alertD: 'The clock starts the day you receive it.', alertGo: 'Act now',
       demand: 'How can we help?',
-      chips: ['Appeal an OQTF', 'Residence permit', 'Renewal', 'Citizenship', 'Visa', 'Family reunification', 'DALO', 'DCEM'],
+      chips: ['Appeal an OQTF', 'Residence permit', 'Renewal', 'No récépissé', 'Citizenship', 'Visa', 'Family reunification', 'DALO', 'DCEM'],
       oEyebrow: 'Our priority', oH2: 'OQTF appeals.',
       oP: 'An order to leave France can be challenged. We write your appeal and file it before the deadline runs out.',
       oBtn: 'How it works', oCall: 'Urgent',
@@ -267,7 +282,7 @@ const d: typeof fr = {
       formTitle: 'Every hour counts.',
     },
     servicesPage: {
-      title: 'All services', desc: 'OQTF appeals, residence permits, French citizenship, visas, family reunification, DALO, DCEM. Administrative support.',
+      title: 'All services', desc: 'OQTF appeals, residence permits, French citizenship, visas, urgent interim relief (référé), family reunification, DALO, DCEM. Administrative support.',
       h1: 'Services.', featD: '30 days, 7 days or 24 hours — act before the deadline.',
     },
     why: {
