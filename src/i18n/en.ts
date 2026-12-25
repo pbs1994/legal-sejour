@@ -176,7 +176,7 @@ const d: typeof fr = {
     footer: {
       tagline: 'Administrative support for living in France. Independent, discreet, thorough.',
       rdv: 'Free first appointment', services: 'Services', refs: 'Useful links', contact: 'Contact', book: 'Book an appointment',
-      area: 'Paris & Île-de-France', hours: 'Mon – Fri, 9:30 am – 7 pm',
+      hours: 'Mon – Fri, 9:30 am – 7 pm',
       note: 'Légal Séjour is a private administrative support service — not a government body and not a law firm. Official procedures are free on government websites; our services are paid, and you always get a quote first.',
       legal: 'Legal notice (FR)', privacy: 'Privacy (FR)', legalNav: 'Notices',
     },

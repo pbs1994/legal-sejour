@@ -176,7 +176,7 @@ const d: typeof fr = {
     footer: {
       tagline: 'Le ayudamos con los papeles para vivir en Francia. Independientes, discretos, rigurosos.',
       rdv: '1.ª cita gratis', services: 'Servicios', refs: 'Enlaces útiles', contact: 'Contacto', book: 'Pedir cita',
-      area: 'París e Île-de-France', hours: 'Lunes a viernes, 9:30–19:00',
+      hours: 'Lunes a viernes, 9:30–19:00',
       note: 'Légal Séjour es un servicio privado de gestión administrativa: no somos un organismo público ni un despacho de abogados. Los trámites oficiales son gratuitos en las webs de la administración; nuestros servicios son de pago y siempre conocerá el precio antes.',
       legal: 'Aviso legal (FR)', privacy: 'Privacidad (FR)', legalNav: 'Avisos',
     },

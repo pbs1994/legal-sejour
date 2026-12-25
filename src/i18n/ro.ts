@@ -176,7 +176,7 @@ const d: typeof fr = {
     footer: {
       tagline: 'Vă ajutăm cu actele pentru viața în Franța. Independent, discret, temeinic.',
       rdv: 'Prima întâlnire gratuită', services: 'Servicii', refs: 'Linkuri utile', contact: 'Contact', book: 'Programare',
-      area: 'Paris și Île-de-France', hours: 'Luni–vineri, 9:30–19:00',
+      hours: 'Luni–vineri, 9:30–19:00',
       note: 'Légal Séjour este un serviciu privat de asistență administrativă — nu o instituție publică și nu un cabinet de avocatură. Procedurile oficiale sunt gratuite pe site-urile statului; serviciile noastre sunt cu plată, iar prețul îl știți dinainte.',
       legal: 'Informații despre site (FR)', privacy: 'Confidențialitate (FR)', legalNav: 'Informații',
     },

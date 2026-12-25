@@ -186,7 +186,7 @@ const ui = {
   footer: {
     tagline: 'Accompagnement administratif en droit au séjour. Indépendant, discret, rigoureux.',
     rdv: '1<sup>er</sup> RDV gratuit', services: 'Services', refs: 'Repères', contact: 'Contact', book: 'Prendre rendez-vous',
-    area: 'Paris & Île-de-France', hours: 'Lun. — Ven. : 9h30 — 19h00',
+    hours: 'Lun. — Ven. : 9h30 — 19h00',
     note: 'Légal Séjour est un service privé d’accompagnement administratif. Il n’est ni un organisme public, ni un cabinet d’avocats. Les démarches officielles sont gratuites sur les sites de l’administration ; nos prestations sont payantes et font l’objet d’un devis préalable.',
     legal: 'Mentions légales', privacy: 'Confidentialité', legalNav: 'Liens légaux',
   },
