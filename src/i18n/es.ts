@@ -177,6 +177,7 @@ const d: typeof fr = {
       tagline: 'Le ayudamos con los papeles para vivir en Francia. Independientes, discretos, rigurosos.',
       rdv: '1.ª cita gratis', services: 'Servicios', refs: 'Enlaces útiles', contact: 'Contacto', book: 'Pedir cita',
       hours: 'Lunes a viernes, 9:30–19:00',
+      remote: 'Todos los trámites se pueden hacer también a distancia.',
       note: 'Légal Séjour es un servicio privado de gestión administrativa: no somos un organismo público ni un despacho de abogados. Los trámites oficiales son gratuitos en las webs de la administración; nuestros servicios son de pago y siempre conocerá el precio antes.',
       legal: 'Aviso legal (FR)', privacy: 'Privacidad (FR)', legalNav: 'Avisos',
     },
@@ -195,7 +196,7 @@ const d: typeof fr = {
     formSection: {
       eyebrow: 'Contacto', eyebrowOqtf: 'OQTF — urgente', title: 'Cuéntenos su caso.',
       ticks: ['Primera cita gratis, 30 minutos', 'Por teléfono o videollamada', 'Precio claro antes de decidir'],
-      ticksOqtf: ['Le llamamos los primeros', 'Recurso redactado y presentado a tiempo', 'Precio claro antes de decidir'],
+      ticksOqtf: ['Le llamamos los primeros', 'Recurso redactado y presentado a tiempo', '1.000 €, a pagar en 3 o 4 plazos'],
       call: 'O llámenos:', callOqtf: '¿Es urgente? Llame ahora:',
     },
     form: {
@@ -252,7 +253,7 @@ const d: typeof fr = {
       faq: [
         { q: '¿Son abogados?', a: 'No. Légal Séjour es un servicio privado de gestión administrativa. Redactamos recursos, preparamos expedientes y le acompañamos hasta la resolución.' },
         { q: '¿La primera cita es gratis de verdad?', a: 'Sí. 30 minutos por teléfono o videollamada para entender su caso y proponerle cómo actuar. Sin ningún compromiso.' },
-        { q: '¿Cuánto cuesta?', a: 'Depende de su caso. Tras la primera cita recibe un precio claro, antes de decidir nada.' },
+        { q: '¿Cuánto cuesta?', a: 'El recurso contra una OQTF cuesta 1.000 €, a pagar en 3 o 4 plazos. Para los demás trámites, recibe un precio claro tras la primera cita, antes de decidir nada.' },
         { q: 'He recibido una OQTF. ¿Qué hago?', a: 'Contáctenos enseguida. Redactamos su recurso y lo presentamos dentro del plazo, que puede ser de solo 24 horas.' },
       ],
     },
@@ -261,6 +262,7 @@ const d: typeof fr = {
       desc: '¿Ha recibido una OQTF, la orden de abandonar Francia? Redactamos su recurso ante el tribunal administrativo y lo presentamos a tiempo: en 30 días, 7 días o 24 horas.',
       h1: 'Recurso contra la OQTF.', sub1: 'Una OQTF no es el final.', sub2: 'Dejar pasar el plazo, sí.', sub3: 'Redactamos su recurso y lo presentamos a tiempo.',
       callback: 'Llámenme urgentemente',
+      price: '1.000 €', priceLabel: 'Precio', pay: 'Puede pagar en 3 o 4 plazos',
       howEyebrow: 'Qué hacemos', howH2: 'Su recurso, redactado y presentado.',
       how: [
         { t: 'Estudiamos la resolución', d: 'Qué tipo de medida es, qué plazo se aplica y en qué podemos apoyarnos.' },
@@ -273,6 +275,7 @@ const d: typeof fr = {
       casesEyebrow: 'Situaciones', casesH2: 'Le ayudamos si:',
       cases: ['Le han denegado el permiso con una OQTF', 'Recibió la OQTF tras la denegación del asilo', 'Recibió la OQTF tras un control policial', 'Le han prohibido volver a Francia (IRTF)', 'Está en arresto domiciliario', 'Está en un centro de internamiento'],
       faq: [
+        { q: '¿Cuánto cuesta el recurso contra una OQTF?', a: '1.000 €. Puede pagar en 3 o 4 plazos.' },
         { q: '¿El recurso paraliza la OQTF?', a: 'Por regla general, no pueden expulsarle mientras el tribunal administrativo estudia el recurso. Por eso es clave presentarlo a tiempo.' },
         { q: 'Se me ha pasado el plazo. ¿Es tarde?', a: 'No necesariamente. Un error en la notificación o un cambio en su situación pueden abrir otras vías. Escríbanos y lo comprobamos.' },
         { q: '¿Necesito abogado?', a: 'No. La OQTF se puede recurrir ante el tribunal administrativo sin abogado. Redactamos la demanda, reunimos las pruebas y le preparamos para la vista.' },

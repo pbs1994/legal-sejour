@@ -187,6 +187,7 @@ const ui = {
     tagline: 'Accompagnement administratif en droit au séjour. Indépendant, discret, rigoureux.',
     rdv: '1<sup>er</sup> RDV gratuit', services: 'Services', refs: 'Repères', contact: 'Contact', book: 'Prendre rendez-vous',
     hours: 'Lun. — Ven. : 9h30 — 19h00',
+    remote: 'Toutes vos démarches peuvent aussi se faire à distance.',
     note: 'Légal Séjour est un service privé d’accompagnement administratif. Il n’est ni un organisme public, ni un cabinet d’avocats. Les démarches officielles sont gratuites sur les sites de l’administration ; nos prestations sont payantes et font l’objet d’un devis préalable.',
     legal: 'Mentions légales', privacy: 'Confidentialité', legalNav: 'Liens légaux',
   },
@@ -205,7 +206,7 @@ const ui = {
   formSection: {
     eyebrow: 'Premier contact', eyebrowOqtf: 'Urgence OQTF', title: 'Parlons de votre situation.',
     ticks: ['1<sup>er</sup> rendez-vous gratuit, 30 minutes', 'Par téléphone ou en visio', 'Devis clair avant tout engagement'],
-    ticksOqtf: ['Rappel prioritaire', 'Recours rédigé et déposé dans le délai', 'Devis clair avant tout engagement'],
+    ticksOqtf: ['Rappel prioritaire', 'Recours rédigé et déposé dans le délai', '1 000 €, payables en 3 ou 4 fois'],
     call: 'Ou appelez-nous :', callOqtf: 'Urgence ? Appelez directement :',
   },
   form: {
@@ -262,7 +263,7 @@ const ui = {
     faq: [
       { q: 'Êtes-vous un cabinet d’avocats ?', a: 'Non. Légal Séjour est un service privé d’accompagnement administratif. Nous rédigeons vos recours et dossiers et vous accompagnons jusqu’à la décision.' },
       { q: 'Le premier rendez-vous est-il vraiment gratuit ?', a: 'Oui. 30 minutes, par téléphone ou en visio, pour comprendre votre situation et vous orienter. Sans engagement.' },
-      { q: 'Combien coûte l’accompagnement ?', a: 'Chaque situation est différente. Vous recevez un devis clair après le premier rendez-vous, avant tout engagement.' },
+      { q: 'Combien coûte l’accompagnement ?', a: 'La contestation d’une OQTF coûte 1 000 €, payables en 3 ou 4 fois. Pour les autres démarches, vous recevez un devis clair après le premier rendez-vous, avant tout engagement.' },
       { q: 'J’ai reçu une OQTF, que faire ?', a: 'Contactez-nous immédiatement. Nous rédigeons votre recours et le déposons dans le délai, qui peut être de 24 heures seulement.' },
     ] as QA[],
   },
@@ -271,6 +272,7 @@ const ui = {
     desc: 'Vous avez reçu une OQTF ? Nous rédigeons votre recours devant le tribunal administratif et le déposons dans le délai : 30 jours, 7 jours ou 24 heures.',
     h1: 'Contestation d’OQTF.', sub1: 'Une OQTF n’est pas une fin.', sub2: 'Le délai, si.', sub3: 'Nous rédigeons votre recours et le déposons dans les temps.',
     callback: 'Être rappelé en priorité',
+    price: '1 000 €', priceLabel: 'Tarif', pay: 'Paiement possible en 3 ou 4 fois',
     howEyebrow: 'Notre intervention', howH2: 'Votre recours, rédigé et déposé.',
     how: [
       { t: 'Analyse de la décision', d: 'Nature de la mesure, délai applicable, arguments à soulever.' },
@@ -283,6 +285,7 @@ const ui = {
     casesEyebrow: 'Situations', casesH2: 'Nous intervenons notamment en cas de :',
     cases: ['Refus de titre de séjour avec OQTF', 'OQTF après rejet d’une demande d’asile', 'OQTF à la suite d’un contrôle', 'Interdiction de retour (IRTF)', 'Assignation à résidence', 'Placement en rétention'],
     faq: [
+      { q: 'Combien coûte la contestation d’une OQTF ?', a: '1 000 €. Vous pouvez régler en 3 ou 4 fois.' },
       { q: 'Le recours suspend-il l’OQTF ?', a: 'Le recours devant le tribunal administratif empêche en principe l’exécution de la mesure tant que le juge n’a pas statué. D’où l’importance de le former dans le délai.' },
       { q: 'Le délai est dépassé. Est-ce trop tard ?', a: 'Pas toujours. Une erreur dans la notification ou un changement de situation peut ouvrir d’autres voies. Contactez-nous pour vérifier.' },
       { q: 'Faut-il un avocat ?', a: 'Non. Devant le tribunal administratif, le recours contre une OQTF peut être présenté sans avocat. Nous rédigeons votre requête, réunissons les pièces et préparons l’audience avec vous.' },

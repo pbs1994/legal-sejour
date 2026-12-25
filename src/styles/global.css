@@ -149,3 +149,7 @@ a.card:hover { border-color: transparent; box-shadow: 0 20px 60px -20px rgba(41,
 .prose { max-width: 46rem; display: grid; gap: 1.1rem; }
 .prose h2 { font-size: 1.5rem; margin-top: 1.5rem; }
 .prose a { color: var(--brand); text-decoration: underline; }
+
+/* Bandeau « à distance » : au-dessus de l'en-tête sur toutes les pages, masqué quand le menu mobile (position fixe) est ouvert */
+.remote-bar { text-wrap: balance; background: var(--brand); color: #fff; text-align: center; font-size: .9rem; line-height: 1.35; padding: .55rem var(--pad); }
+body:has(.hdr.m-open) .remote-bar { display: none; }

@@ -177,6 +177,7 @@ const d: typeof fr = {
       tagline: 'Administrative support for living in France. Independent, discreet, thorough.',
       rdv: 'Free first appointment', services: 'Services', refs: 'Useful links', contact: 'Contact', book: 'Book an appointment',
       hours: 'Mon – Fri, 9:30 am – 7 pm',
+      remote: 'We can also handle your whole case remotely.',
       note: 'Légal Séjour is a private administrative support service — not a government body and not a law firm. Official procedures are free on government websites; our services are paid, and you always get a quote first.',
       legal: 'Legal notice (FR)', privacy: 'Privacy (FR)', legalNav: 'Notices',
     },
@@ -195,7 +196,7 @@ const d: typeof fr = {
     formSection: {
       eyebrow: 'Get in touch', eyebrowOqtf: 'OQTF — urgent', title: 'Tell us about your situation.',
       ticks: ['Free 30-minute first appointment', 'By phone or video call', 'A clear quote before you commit'],
-      ticksOqtf: ['We call you back first', 'Appeal written and filed on time', 'A clear quote before you commit'],
+      ticksOqtf: ['We call you back first', 'Appeal written and filed on time', '€1,000, payable in 3 or 4 instalments'],
       call: 'Or call us:', callOqtf: 'Urgent? Call us now:',
     },
     form: {
@@ -252,7 +253,7 @@ const d: typeof fr = {
       faq: [
         { q: 'Are you lawyers?', a: 'No. Légal Séjour is a private administrative support service. We write your appeals, prepare your files and stay with you until the decision.' },
         { q: 'Is the first appointment really free?', a: 'Yes. 30 minutes by phone or video to understand your situation and suggest the way forward. No obligation.' },
-        { q: 'How much does it cost?', a: 'It depends on your situation. After the first appointment you get a clear quote — before you commit to anything.' },
+        { q: 'How much does it cost?', a: 'An OQTF appeal costs €1,000, payable in 3 or 4 instalments. For everything else, you get a clear quote after the first appointment — before you commit to anything.' },
         { q: 'I’ve received an OQTF. What now?', a: 'Contact us straight away. We write your appeal and file it within the deadline — which can be as short as 24 hours.' },
       ],
     },
@@ -261,6 +262,7 @@ const d: typeof fr = {
       desc: 'Received an OQTF (order to leave France)? We write your appeal to the administrative court and file it on time — within 30 days, 7 days or 24 hours.',
       h1: 'OQTF appeals.', sub1: 'An OQTF is not the end.', sub2: 'Missing the deadline is.', sub3: 'We write your appeal and file it on time.',
       callback: 'Call me back urgently',
+      price: '€1,000', priceLabel: 'Price', pay: 'You can pay in 3 or 4 instalments',
       howEyebrow: 'What we do', howH2: 'Your appeal, written and filed.',
       how: [
         { t: 'We read the decision', d: 'What kind of order it is, which deadline applies, what can be argued.' },
@@ -273,6 +275,7 @@ const d: typeof fr = {
       casesEyebrow: 'Situations', casesH2: 'We can help if:',
       cases: ['Your permit was refused with an OQTF', 'You received an OQTF after an asylum refusal', 'You received an OQTF after a police check', 'You were given a re-entry ban (IRTF)', 'You are under house arrest', 'You are held in a detention centre'],
       faq: [
+        { q: 'How much does an OQTF appeal cost?', a: '€1,000. You can pay in 3 or 4 instalments.' },
         { q: 'Does appealing stop the OQTF?', a: 'As a rule, you cannot be removed while the administrative court is considering your appeal. That is why it must be filed on time.' },
         { q: 'I’ve missed the deadline. Is it too late?', a: 'Not necessarily. A mistake in how the decision was served, or a change in your situation, can open other options. Contact us and we’ll check.' },
         { q: 'Do I need a lawyer?', a: 'No. You can appeal an OQTF to the administrative court without a lawyer. We write your application, gather the evidence and prepare you for the hearing.' },

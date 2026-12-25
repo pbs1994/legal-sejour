@@ -177,6 +177,7 @@ const d: typeof fr = {
       tagline: 'Vă ajutăm cu actele pentru viața în Franța. Independent, discret, temeinic.',
       rdv: 'Prima întâlnire gratuită', services: 'Servicii', refs: 'Linkuri utile', contact: 'Contact', book: 'Programare',
       hours: 'Luni–vineri, 9:30–19:00',
+      remote: 'Toate demersurile se pot face și la distanță.',
       note: 'Légal Séjour este un serviciu privat de asistență administrativă — nu o instituție publică și nu un cabinet de avocatură. Procedurile oficiale sunt gratuite pe site-urile statului; serviciile noastre sunt cu plată, iar prețul îl știți dinainte.',
       legal: 'Informații despre site (FR)', privacy: 'Confidențialitate (FR)', legalNav: 'Informații',
     },
@@ -195,7 +196,7 @@ const d: typeof fr = {
     formSection: {
       eyebrow: 'Contact', eyebrowOqtf: 'OQTF — urgent', title: 'Povestiți-ne situația dumneavoastră.',
       ticks: ['Prima întâlnire gratuită, 30 de minute', 'La telefon sau pe video', 'Un preț clar înainte să vă hotărâți'],
-      ticksOqtf: ['Vă sunăm primii', 'Contestația, redactată și depusă la timp', 'Un preț clar înainte să vă hotărâți'],
+      ticksOqtf: ['Vă sunăm primii', 'Contestația, redactată și depusă la timp', '1.000 €, cu plata în 3 sau 4 rate'],
       call: 'Sau sunați-ne:', callOqtf: 'E urgent? Sunați acum:',
     },
     form: {
@@ -252,7 +253,7 @@ const d: typeof fr = {
       faq: [
         { q: 'Sunteți avocați?', a: 'Nu. Légal Séjour este un serviciu privat de asistență administrativă. Redactăm contestații, pregătim dosare și rămânem alături de dumneavoastră până la decizie.' },
         { q: 'Prima întâlnire e chiar gratuită?', a: 'Da. 30 de minute la telefon sau pe video: înțelegem situația și vă spunem cum să procedați. Fără nicio obligație.' },
-        { q: 'Cât costă?', a: 'Depinde de situație. După prima întâlnire primiți un preț clar — înainte să vă hotărâți.' },
+        { q: 'Cât costă?', a: 'Contestarea unei OQTF costă 1.000 €, cu plata în 3 sau 4 rate. Pentru celelalte demersuri primiți un preț clar după prima întâlnire, înainte să vă hotărâți.' },
         { q: 'Am primit o OQTF. Ce fac?', a: 'Contactați-ne imediat. Redactăm contestația și o depunem în termen — care poate fi de doar 24 de ore.' },
       ],
     },
@@ -261,6 +262,7 @@ const d: typeof fr = {
       desc: 'Ați primit o OQTF, adică ordinul de a părăsi Franța? Redactăm contestația la tribunalul administrativ și o depunem la timp: în 30 de zile, 7 zile sau 24 de ore.',
       h1: 'Contestarea OQTF.', sub1: 'O OQTF nu e capăt de drum.', sub2: 'Un termen ratat, da.', sub3: 'Redactăm contestația și o depunem la timp.',
       callback: 'Sunați-mă urgent',
+      price: '1.000 €', priceLabel: 'Preț', pay: 'Puteți plăti în 3 sau 4 rate',
       howEyebrow: 'Ce facem', howH2: 'Contestația, redactată și depusă.',
       how: [
         { t: 'Citim decizia', d: 'Ce fel de măsură este, ce termen se aplică, pe ce ne putem sprijini.' },
@@ -273,6 +275,7 @@ const d: typeof fr = {
       casesEyebrow: 'Situații', casesH2: 'Vă putem ajuta dacă:',
       cases: ['Vi s-a refuzat permisul și ați primit OQTF', 'Ați primit OQTF după respingerea azilului', 'Ați primit OQTF după un control al actelor', 'Vi s-a interzis revenirea în Franța (IRTF)', 'Sunteți în arest la domiciliu', 'Sunteți într-un centru de reținere'],
       faq: [
+        { q: 'Cât costă contestarea unei OQTF?', a: '1.000 €. Puteți plăti în 3 sau 4 rate.' },
         { q: 'Contestația oprește OQTF?', a: 'De regulă, cât timp tribunalul administrativ judecă contestația, nu puteți fi îndepărtat(ă) din Franța. De aceea trebuie depusă la timp.' },
         { q: 'A trecut termenul. E prea târziu?', a: 'Nu neapărat. O greșeală la comunicarea deciziei sau o schimbare în viața dumneavoastră pot deschide alte căi. Scrieți-ne și verificăm.' },
         { q: 'Am nevoie de avocat?', a: 'Nu. OQTF se poate contesta la tribunalul administrativ și fără avocat. Redactăm cererea, strângem dovezile și vă pregătim pentru ședință.' },

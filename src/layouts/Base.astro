@@ -43,6 +43,7 @@ const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
   <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SK8TZM5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="#main" class="sr-only">{T.nav.skip}</a>
+    <p class="remote-bar">{T.footer.remote}</p>
     <Header />
     <main id="main"><slot /></main>
     <Footer />
