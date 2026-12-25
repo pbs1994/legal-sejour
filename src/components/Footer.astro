@@ -6,6 +6,7 @@ import { getLang, t, lp } from '../i18n';
 const lang = getLang(Astro.url);
 const T = t(lang);
 const F = T.footer;
+const mapHref = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${SITE.address.street}, ${SITE.address.zip} ${SITE.address.city}`);
 const year = new Date().getFullYear();
 ---
 <footer class="ftr">
@@ -40,6 +41,7 @@ const year = new Date().getFullYear();
       <ul>
         {SITE.phone && <li><a href={telHref(SITE.phone)}>{SITE.phone}</a></li>}
         <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        <li><a href={mapHref} rel="noopener" target="_blank">{SITE.address.street}<br />{SITE.address.zip} {SITE.address.city}</a></li>
         <li class="dim">{F.area}</li>
         <li class="dim">{F.hours}</li>
       </ul>

@@ -4,6 +4,8 @@ export const SITE = {
   url: 'https://legal-sejour.fr',
   phone: '07 52 28 26 76', // vide → bouton téléphone masqué
   email: 'legal.sejour.france@gmail.com',
+  // Adresse affichée au public (pied de page) ; le siège officiel est dans legal.address
+  address: { street: '2 Avenue du Général Leclerc', zip: '77330', city: 'Ozoir-la-Ferrière' },
   // Cal.com : page de réservation (synchronisée avec Google Agenda)
   cal: 'legal-sejour/rendez-vous-gratuit-30min',
   // Mentions légales (source : synthèse Guichet unique, formalité J00304160591). Sans nom, à la demande du client.
